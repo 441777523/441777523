@@ -18,10 +18,21 @@
 
 ---
 
-### 🌐 置顶推荐：[SoftSky · 全球 AI & 云全免费资源雷达](https://wool.softsky.site/?sort=new)
-
-> 实时聚合全球 **6,172+** 条有效免费 AI 大模型 API、免绑卡额度、免费生图生视频、永久免费 VPS / GPU 与域名资源，每 **10 分钟** 自动采集、存活探测与去重质检！
+> [!TIP]
+> ### 🌐 置顶推荐：[SoftSky · 全球 AI & 云全免费资源雷达](https://wool.softsky.site/?sort=new)
+> 实时聚合全球 **6,300+** 条有效免费 AI 大模型 API、免绑卡额度、免费生图生视频、永久免费 VPS / GPU、纯净住宅 IP 与域名资源，每 **10 分钟** 自动采集、存活探测与去重质检！
 > 👉 立即访问：[**https://wool.softsky.site/?sort=new**](https://wool.softsky.site/?sort=new) ｜ 开源导航仓：[**441777523/softsky-ai-free-radar**](https://github.com/441777523/softsky-ai-free-radar)
+>
+> 🎁 **主页专属福利 · 免费赠送 10 张「1 小时 VIP 体验卡」（每张可解锁 10 条会员严选，先到先得）**
+> 打开 [**wool.softsky.site**](https://wool.softsky.site/?sort=new) → 登录后点击「兑换码」输入以下任意一张即可激活（每账号限兑 1 次）：
+>
+> | # | 兑换码 | # | 兑换码 |
+> | :-: | :--- | :-: | :--- |
+> | 1 | `TRY1H-93F96A-9995C3` | 6 | `TRY1H-6AAEF4-49A4C3` |
+> | 2 | `TRY1H-DADAB4-ED3743` | 7 | `TRY1H-7E7CB6-62E5E9` |
+> | 3 | `TRY1H-46D9A4-9EE5FE` | 8 | `TRY1H-F9271A-31C7D9` |
+> | 4 | `TRY1H-54B5B8-4E22F7` | 9 | `TRY1H-A18E70-F40B74` |
+> | 5 | `TRY1H-B7AA56-F85536` | 10 | `TRY1H-0120EC-C8C9A2` |
 
 ---
 
