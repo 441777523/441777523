@@ -5,7 +5,7 @@
 **AI Agent 工具链 · Magpie 插件生态 · 全球免费 AI & 云资源雷达作者**
 
 <p>
-  <a href="https://wool.softsky.site/?sort=new"><img src="https://img.shields.io/badge/%F0%9F%94%A5%20SoftSky%20%E5%85%A8%E7%90%83%20AI%20%E7%BE%8A%E6%AF%9B%E7%BD%91-6172%2B%20%E5%85%8D%E8%B4%B9%20API%2FVPS%2FGPU-ff6b00?style=for-the-badge&logo=cloudflare&logoColor=white" alt="SoftSky 全球 AI & 云全免费资源雷达" /></a>
+  <a href="https://wool.softsky.site/?sort=new"><img src="https://img.shields.io/badge/%F0%9F%94%A5%20SoftSky%20%E5%85%A8%E7%90%83%20AI%20%E7%BE%8A%E6%AF%9B%E7%BD%91-19200%2B%20%E5%85%8D%E8%B4%B9%20API%2FVPS%2FGPU-ff6b00?style=for-the-badge&logo=cloudflare&logoColor=white" alt="SoftSky 全球 AI & 云全免费资源雷达" /></a>
 </p>
 
 <p>
@@ -20,7 +20,7 @@
 
 > [!TIP]
 > ### 🌐 置顶推荐：[SoftSky · 全球 AI & 云全免费资源雷达](https://wool.softsky.site/?sort=new)
-> 实时聚合全球 **6,300+** 条有效免费 AI 大模型 API、免绑卡额度、免费生图生视频、永久免费 VPS / GPU、纯净住宅 IP 与域名资源，每 **10 分钟** 自动采集、存活探测与去重质检！
+> 实时聚合全球 **19,200+** 条有效免费 AI 大模型 API、免绑卡额度、免费生图生视频、永久免费 VPS / GPU、纯净住宅 IP 与域名资源，每 **10 分钟** 自动采集、存活探测与去重质检！
 > 👉 立即访问：[**https://wool.softsky.site/?sort=new**](https://wool.softsky.site/?sort=new) ｜ 开源导航仓：[**441777523/softsky-ai-free-radar**](https://github.com/441777523/softsky-ai-free-radar)
 >
 > 🎁 **主页专属福利 · 免费赠送 10 张「1 小时 VIP 体验卡」（每张可解锁 10 条会员严选，先到先得）**
